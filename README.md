@@ -1,6 +1,6 @@
-# DocuMind - Ask Questions From Your PDF
+# QuestDoc - Ask Questions From Your PDF
 
-DocuMind is a simple website. You can upload any PDF here and ask any question from that PDF. You will get the answer from the same PDF.
+QuestDoc is a simple website. You can upload any PDF here and ask any question from that PDF. You will get the answer from the same PDF.
 
 ## What can it do?
 - Upload any PDF
